@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Discover Egypt</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- ===== الواجهة ===== -->
+  <header>
+    <p class="brand">✦ DISCOVER EGYPT ✦</p>
+    <div class="sun"></div>
+    <h1>Where History <span class="gold">Lives Forever</span></h1>
+    <p id="intro">7000 years of stories are waiting for you.</p>
+    <button id="startBtn">Start Exploring</button>
+    <div class="desert">
+      <div class="pyramid small-pyramid"></div>
+      <div class="pyramid big-pyramid"></div>
+      <div class="pyramid mid-pyramid"></div>
+    </div>
+    <div class="sand">
+      <div class="camel">🐪</div>
+    </div>
+  </header>
+
+  <!-- ===== أرقام ===== -->
+  <div class="band dark">
+    <div class="stat"><h2>7000+</h2><p>Years of history</p></div>
+    <div class="stat"><h2>100+</h2><p>Pyramids</p></div>
+    <div class="stat"><h2>6650</h2><p>Km of the Nile</p></div>
+  </div>
+
+  <!-- ===== المدن ===== -->
+  <div class="band">
+    <h2 class="title">Top Destinations</h2>
+    <p>Choose a city to learn about it.</p>
+
+    <div class="city">
+      <div class="icon cairo">🕌</div>
+      <h3>Cairo</h3>
+      <p>The city that never sleeps</p>
+      <button id="cairoBtn">Explore</button>
+    </div>
+    <div class="city">
+      <div class="icon giza">🐫</div>
+      <h3>Giza</h3>
+      <p>Home of the Pyramids</p>
+      <button id="gizaBtn">Explore</button>
+    </div>
+    <div class="city">
+      <div class="icon luxor">🏛️</div>
+      <h3>Luxor</h3>
+      <p>The open-air museum</p>
+      <button id="luxorBtn">Explore</button>
+    </div>
+    <div class="city">
+      <div class="icon aswan">⛵</div>
+      <h3>Aswan</h3>
+      <p>Calm Nile and warm people</p>
+      <button id="aswanBtn">Explore</button>
+    </div>
+    <div class="city">
+      <div class="icon alex">🌊</div>
+      <h3>Alexandria</h3>
+      <p>Bride of the Mediterranean</p>
+      <button id="alexBtn">Explore</button>
+    </div>
+    <div class="city">
+      <div class="icon sharm">🐠</div>
+      <h3>Sharm</h3>
+      <p>Diving in the Red Sea</p>
+      <button id="sharmBtn">Explore</button>
+    </div>
+
+    <p id="info" class="info">Click any city to see more.</p>
+  </div>
+
+  <!-- ===== النيل ===== -->
+  <div class="band nile">
+    <h2 class="title">Sail The Nile</h2>
+    <p id="sail">The felucca is waiting at the shore.</p>
+    <div class="river">
+      <div class="boat">⛵</div>
+    </div>
+    <button id="sailBtn">Start Sailing</button>
+  </div>
+
+  <!-- ===== الأكل ===== -->
+  <div class="band">
+    <h2 class="title">Taste Egypt</h2>
+    <div class="food">
+      <div class="emoji">🥘</div>
+      <h3>Koshary</h3>
+      <p>Rice, lentils and pasta</p>
+    </div>
+    <div class="food">
+      <div class="emoji">🧆</div>
+      <h3>Taameya</h3>
+      <p>The Egyptian falafel</p>
+    </div>
+    <div class="food">
+      <div class="emoji">🍮</div>
+      <h3>Om Ali</h3>
+      <p>Warm and sweet dessert</p>
+    </div>
+  </div>
+
+  <!-- ===== المسابقة ===== -->
+  <div class="band dark">
+    <h2 class="title">Test Yourself</h2>
+
+    <div class="question">
+      <h3>1. Who built the Great Pyramid?</h3>
+      <button id="q1a">Khufu</button>
+      <button id="q1b">Ramses II</button>
+      <p id="r1">Choose an answer.</p>
+    </div>
+
+    <div class="question">
+      <h3>2. Where is the Valley of the Kings?</h3>
+      <button id="q2a">Aswan</button>
+      <button id="q2b">Luxor</button>
+      <p id="r2">Choose an answer.</p>
+    </div>
+
+    <div class="question">
+      <h3>3. Which sea is next to Alexandria?</h3>
+      <button id="q3a">Mediterranean</button>
+      <button id="q3b">Red Sea</button>
+      <p id="r3">Choose an answer.</p>
+    </div>
+  </div>
+
+  <!-- ===== الباقات ===== -->
+  <div class="band">
+    <h2 class="title">Travel Packages</h2>
+    <div class="plan">
+      <h3>CLASSIC</h3>
+      <p class="price">3 Days</p>
+      <ul>
+        <li>Cairo and Giza</li>
+        <li>Museum visit</li>
+        <li>Tour guide</li>
+      </ul>
+      <button id="classicBtn">Book</button>
+    </div>
+    <div class="plan best">
+      <h3>ROYAL</h3>
+      <p class="price">7 Days</p>
+      <ul>
+        <li>Luxor and Aswan</li>
+        <li>Nile cruise</li>
+        <li>All meals</li>
+      </ul>
+      <button id="royalBtn">Book</button>
+    </div>
+    <div class="plan">
+      <h3>SEA</h3>
+      <p class="price">5 Days</p>
+      <ul>
+        <li>Sharm El Sheikh</li>
+        <li>Diving trip</li>
+        <li>Beach hotel</li>
+      </ul>
+      <button id="seaBtn">Book</button>
+    </div>
+    <p id="booking" class="info">No package booked yet.</p>
+  </div>
+
+  <!-- ===== التسجيل ===== -->
+  <div class="band nile">
+    <div class="join">
+      <h2 class="title">Join Our Trip</h2>
+      <form>
+        <label for="username">User Name:</label>
+        <input type="text" id="username">
+        <br><br>
+        <label for="password" class="pass">Password:</label>
+        <input type="password" id="password">
+        <br>
+        <button type="button" id="joinBtn">Submit</button>
+      </form>
+      <p id="message"></p>
+    </div>
+  </div>
+
+  <footer>
+    <p class="brand">✦ DISCOVER EGYPT ✦</p>
+    <p>Built using HTML, CSS and JavaScript</p>
+  </footer>
+
+  <script src="code.js"></script>
+</body>
+</html>

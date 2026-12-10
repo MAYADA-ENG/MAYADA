@@ -1,0 +1,305 @@
+/* ===== الأساسيات ===== */
+body {
+  font-family: "Segoe UI", Arial, sans-serif;
+  margin: 0;
+  background-color: #fbf5e9;
+  color: #2b2118;
+  text-align: center;
+}
+
+h1, h2, h3 {
+  font-family: Georgia, serif;
+}
+
+h1 {
+  font-size: 46px;
+  margin: 20px 10px;
+}
+
+.title {
+  font-size: 34px;
+  letter-spacing: 2px;
+  margin-top: 0;
+}
+
+.brand {
+  letter-spacing: 6px;
+  color: #d9a441;
+}
+
+.gold {
+  display: inline;
+  color: #ffd276;
+}
+
+/* ===== الواجهة ===== */
+header {
+  background-color: #1d2347;
+  color: white;
+  padding-top: 20px;
+}
+
+.sun {
+  width: 100px;
+  height: 100px;
+  margin: 30px auto;
+  border-radius: 50%;
+  background-color: #ffb347;
+  animation: glow 3s infinite alternate;
+}
+
+/* الأهرامات معمولة بالـ border */
+.desert {
+  margin-top: 30px;
+}
+
+.pyramid {
+  display: inline-block;
+  width: 0;
+  height: 0;
+}
+
+.big-pyramid {
+  border-left: 80px solid transparent;
+  border-right: 80px solid transparent;
+  border-bottom: 140px solid #e0ac58;
+}
+
+.mid-pyramid {
+  border-left: 55px solid transparent;
+  border-right: 55px solid transparent;
+  border-bottom: 100px solid #c88f3f;
+}
+
+.small-pyramid {
+  border-left: 40px solid transparent;
+  border-right: 40px solid transparent;
+  border-bottom: 70px solid #b57d33;
+}
+
+.sand {
+  background-color: #e9c27d;
+  padding: 10px 20px;
+  text-align: left;
+}
+
+.camel {
+  display: inline-block;
+  font-size: 45px;
+  animation: walk 6s infinite alternate;
+}
+
+/* ===== الأقسام ===== */
+.band {
+  padding: 60px 15px;
+}
+
+.dark {
+  background-color: #2b2118;
+  color: #fbf5e9;
+}
+
+.nile {
+  background-color: #0f5e73;
+  color: white;
+}
+
+.stat {
+  display: inline-block;
+  width: 200px;
+  margin: 10px;
+  color: #ffd276;
+}
+
+.stat h2 {
+  font-size: 44px;
+  margin: 0;
+}
+
+/* ===== المدن ===== */
+.city {
+  display: inline-block;
+  vertical-align: top;
+  width: 240px;
+  height: 300px;
+  margin: 14px;
+  padding: 20px 10px;
+  background-color: white;
+  border-radius: 120px 120px 20px 20px;
+  box-shadow: 0 10px 25px #d8c7a5;
+}
+
+.city:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 20px 35px #c4a96f;
+}
+
+.icon {
+  width: 120px;
+  margin: 0 auto;
+  padding: 25px 0;
+  font-size: 55px;
+  border-radius: 50%;
+  border: solid 4px #d9a441;
+}
+
+.cairo { background-color: #f6d7a7; }
+.giza  { background-color: #ffe29a; }
+.luxor { background-color: #f3c1a6; }
+.aswan { background-color: #c6e8d5; }
+.alex  { background-color: #bfe0f5; }
+.sharm { background-color: #b9eef0; }
+
+.info {
+  display: inline-block;
+  max-width: 600px;
+  margin-top: 30px;
+  padding: 16px 30px;
+  background-color: white;
+  color: #2b2118;
+  border: dashed 2px #d9a441;
+  border-radius: 14px;
+}
+
+/* ===== النيل ===== */
+.river {
+  max-width: 500px;
+  margin: 20px auto;
+  text-align: left;
+  border-bottom: double 12px #7fd0e0;
+}
+
+.boat {
+  display: inline-block;
+  font-size: 70px;
+  animation: sail 4s infinite alternate;
+}
+
+/* ===== الأكل ===== */
+.food {
+  display: inline-block;
+  vertical-align: top;
+  width: 220px;
+  margin: 15px;
+  padding: 20px;
+  background-color: #fff;
+  border: solid 2px #d9a441;
+  border-radius: 24px;
+}
+
+.food:hover {
+  transform: rotate(-3deg) scale(1.05);
+}
+
+.emoji {
+  display: inline-block;
+  font-size: 70px;
+  animation: dance 2s infinite alternate;
+}
+
+/* ===== المسابقة ===== */
+.question {
+  max-width: 560px;
+  margin: 20px auto;
+  padding: 20px 20px;
+  border: solid 1px #d9a441;
+  border-radius: 18px;
+} 
+
+/* ===== الباقات ===== */
+.plan {
+  display: inline-block;
+  vertical-align: top;
+  width: 240px;
+  margin: 14px;
+  padding: 20px;
+  background-color: white;
+  border: solid 2px #e6d4ae;
+  border-radius: 20px;
+}
+
+.plan:hover {
+  transform: scale(1.05);
+}
+
+.plan ul {
+  text-align: left;
+  line-height: 2;
+}
+
+.best {
+  background-color: #1d2347;
+  color: white;
+  border: double 8px #ffd276;
+  box-shadow: 0 0 30px #d9a441;
+}
+
+.price {
+  font-size: 32px;
+  color: #d9a441;
+  margin: 0;
+}
+
+/* ===== الزراير ===== */
+button {
+  background-color: #d9a441;
+  color: #1d1710;
+  border: solid 2px #d9a441;
+  border-radius: 50px;
+  padding: 11px 28px;
+  margin: 6px;
+}
+
+button:hover {
+  background-color: white;
+  color: #8a5a0a;
+  transform: scale(1.1);
+}
+
+/* ===== الفورم ===== */
+.join {
+  max-width: 340px;
+  margin: 0 auto;
+  padding: 30px 20px;
+  background-color: white;
+  color: #2b2118;
+  border-radius: 24px;
+  box-shadow: 0 15px 35px #083642;
+}
+
+input {
+  padding: 8px;
+  border: solid 1px #c9b58a;
+  border-radius: 8px;
+}
+
+.pass {
+  padding-right: 10px;
+}
+
+footer {
+  background-color: #1d2347;
+  color: white;
+  padding: 30px;
+}
+
+/* ===== الأنيميشن ===== */
+@keyframes glow {
+  from { transform: scale(1);   box-shadow: 0 0 30px; #ff8c42}
+  to   { transform: scale(1.1); box-shadow: 0 0 80px #ff8c42; }
+}
+
+@keyframes walk {
+  from { transform: translateX(0) scaleX(-1); }
+  to   { transform: translateX(220px) scaleX(-1); }
+}
+
+@keyframes sail {
+  from { transform: translate(0, 0) rotate(-5deg) scale(1); }
+  to   { transform: translate(230px, 0) rotate(5deg) scale(10); }
+}
+
+@keyframes dance {
+  from { transform: translateY(0) rotate(-8deg); }
+  to   { transform: translateY(-10px) rotate(8deg); }
+}
